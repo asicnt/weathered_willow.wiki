@@ -1,5 +1,4 @@
 # Weathered Willow GDD
-[![forthebadge](https://forthebadge.com/images/badges/made-with-markdown.svg)](https://forthebadge.com)
 
 Game Design Document for Weathered Willow (Working Wtitle)
 
